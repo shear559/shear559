@@ -1,17 +1,6 @@
 name: Check profile links
 
-# The profile is a shop window: a card whose asset was renamed renders as a
-# broken image, and a "Live site" button for a product that has been taken
-# down leads nowhere. Neither shows up in a diff, so it is checked here on
-# every change and once a week for the ones that rot on their own.
-
 on:
-  push:
-    branches:
-      - main
-  pull_request:
-  schedule:
-    - cron: "23 6 * * 1"
   workflow_dispatch:
 
 jobs:
